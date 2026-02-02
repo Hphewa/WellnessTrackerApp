@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/progress">
+        <shape
+            android:innerRadiusRatio="3"
+            android:shape="ring"
+            android:thicknessRatio="8"
+            android:useLevel="true">
+            <gradient
+                android:startColor="@color/progressStart"
+                android:centerColor="@color/progressMid"
+                android:endColor="@color/progressEnd"
+                android:angle="0" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">FlowLife</string>
+
+    <!-- Bottom nav titles -->
+    <string name="tab_habits">Habits</string>
+    <string name="tab_mood">Mood</string>
+    <string name="tab_hydration">Hydration</string>
+    <string name="tab_insights">Insights</string>
+
+    <!-- Common actions/labels -->
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="hydration_text">Time to drink water 💧</string>
+
+    <!-- Mood tracking -->
+    <string name="pick_how_you_feel">How are you feeling right now?</string>
+    <string name="optional_note">Add a note (optional)</string>
+    <string name="emoji_1">😀</string>
+    <string name="emoji_2">🙂</string>
+    <string name="emoji_3">😐</string>
+    <string name="emoji_4">🙁</string>
+    <string name="emoji_5">😢</string>
+
+    <string name="weekly_overview">Weekly Overview</string>
+
+    <!-- Habits -->
+    <string name="habits_title">Today\'s Habits</string>
+    <string name="add_habit">Add New Habit</string>
+    <string name="search_habits">Search your habits...</string>
+    <string name="progress_title">Today\'s Progress</string>
+    <string name="your_habits">Your Habits</string>
+    <string name="add_new_habit">Add new habit</string>
+
+    <!-- Mood -->
+    <string name="mood_title">Mood Journal</string>
+    <string name="mood_subtitle">Track your feelings and emotions</string>
+    <string name="how_feeling">How are you feeling?</string>
+    <string name="recent_moods">Recent Moods</string>
+    <string name="tap_button_log_mood">Tap the + button to log your current mood</string>
+    <string name="add_mood_entry">Add mood entry</string>
+    <string name="todays_mood">Today\'s Mood.</string>
+    <string name="mood_summary">Mood Summary</string>
+    <string name="track_emotional_journey">Track your emotional journey!</string>
+    <string name="your_mood_entries">Your Mood Entries</string>
+    <string name="positive_mood">Positive Mood</string>
+    <string name="happy_mood">Happy</string>
+    <string name="sample_time">09:39 PM</string>
+    <string name="sample_note">Feeling great today!</string>
+    <string name="how_are_you_today">How are you today?</string>
+    <string name="add_description_optional">Add a description (optional)</string>
+    <string name="close_dialog">Close dialog</string>
+
+    <!-- Hydration -->
+    <string name="hydration_title">Hydration Tracker</string>
+    <string name="hydration_subtitle">Stay hydrated with smart reminders</string>
+    <string name="water_goal">Daily Water Goal</string>
+    <string name="reminder_settings">Reminder Settings</string>
+    <string name="enable_reminders">Enable Reminders</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="test_notification">Test Notification</string>
+
+    <!-- Insights -->
+    <string name="insights_title">Insights &amp; Analytics</string>
+    <string name="insights_subtitle">Track your wellness journey with data</string>
+    <string name="mood_trends">Mood Trends</string>
+    <string name="habits_done">Habits Done</string>
+    <string name="moods_logged">Moods Logged</string>
+
+</resources>

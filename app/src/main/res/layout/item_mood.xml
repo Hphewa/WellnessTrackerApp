@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardElevation="0dp"
+    app:cardForegroundColor="@android:color/transparent"
+    app:strokeWidth="0dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:id="@+id/moodCardLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_mood_entry_neutral"
+        android:padding="16dp">
+
+        <!-- Mood emoji -->
+        <TextView
+            android:id="@+id/tvMoodEmoji"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="😊"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:background="@drawable/mood_icon_background"
+            android:layout_marginEnd="16dp" />
+
+        <!-- Mood content -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Time -->
+            <TextView
+                android:id="@+id/tvMoodTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Today, 2:30 PM"
+                android:textSize="14sp"
+                android:textColor="@color/textColorSecondary"
+                android:fontFamily="sans-serif" />
+
+            <!-- Note -->
+            <TextView
+                android:id="@+id/tvMoodNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Feeling great today!"
+                android:textSize="16sp"
+                android:textColor="@color/textColorPrimary"
+                android:fontFamily="sans-serif"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+        <!-- Options button -->
+        <ImageView
+            android:id="@+id/btnDeleteMood"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_colon"
+            android:tint="@color/iconNeutral"
+            android:background="@drawable/menu_button_background"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="6dp"
+            android:contentDescription="Mood options" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

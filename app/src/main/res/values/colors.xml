@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple-Blue Theme with Hot Pink Accents -->
+            
+    <!-- Primary Colors - Purple-Blue gradient -->
+    <color name="primaryColor">#8A2BE2</color>          <!-- Purple-Blue Violet -->
+    <color name="primaryDark">#8A2BE2</color>          <!-- Same purple -->
+    <color name="primaryLight">#4169E1</color>          <!-- Royal Blue -->
+    <color name="secondaryColor">#E4045D</color>        <!-- Hot Pink accent -->
+    
+    <!-- Backgrounds -->
+    <color name="backgroundColor">#FFFFFF</color>        <!-- Pure white background -->
+    <color name="cardBg">#FFECF2</color>               <!-- Very Light Pink cards -->
+    <color name="habitCard">#F0EDDD</color>
+    <color name="habitCard2">#FFF4FF</color>  <!-- Exact card color -->
+    <color name="surfaceColor">#FFE4E1</color>         <!-- Very light pink surface -->
+    
+    <!-- Mood Backgrounds -->
+    <color name="moodHappyBg">#FFF7B3</color>           <!-- Very light yellow -->
+    <color name="moodCalmBg">#FFF2CC</color>           <!-- Very light warm cream for 😊 -->
+    <color name="moodLoveBg">#E8F5E8</color>            <!-- Very light green -->
+    <color name="moodNeutralBg">#F2F3F5</color>        <!-- Very light grey -->
+    <color name="moodSadBg">#E7F0FF</color>            <!-- Very light blue -->
+    <color name="moodAngryBg">#FFE5E7</color>          <!-- Very light red -->
+    
+    <!-- Text Colors -->
+    <color name="textColorPrimary">#4A004A</color>     <!-- Dark purple text -->
+    <color name="textColorSecondary">#8A2BE2</color>   <!-- Purple text -->
+    <color name="textColorTertiary">#4169E1</color>    <!-- Blue text -->
+    <color name="textOnPrimary">#FFFFFF</color>        <!-- White text on purple -->
+    <color name="textColorDescription">#666666</color> <!-- More visible ash color for descriptions -->
+    <color name="uncheckedLineColor">#E5E7EB</color>    <!-- Neutral ash for unchecked lines -->
+    
+    <!-- Status Colors - Changed checked line to green -->
+    <color name="successColor">#10B981</color>          <!-- Mint green success -->
+    <color name="successMint">#10B981</color>        <!-- icon/check stroke -->
+    <color name="successMintFill">#DCFCE7</color>    <!-- circle fill -->
+    <color name="successMintStroke">#A7F3D0</color>  <!-- circle ring -->
+    <color name="uncheckedFill">#F6F7FB</color>      <!-- neutral circle -->
+    <color name="uncheckedStroke">#E5E7EB</color>    <!-- neutral ring -->
+    <color name="warningColor">#FFB74D</color>          <!-- Warm yellow for pending -->
+    <color name="errorColor">#EF5350</color>            <!-- Soft red for errors -->
+    <color name="infoColor">#4169E1</color>             <!-- Blue for info -->
+    
+    <!-- Progress Circle - Purple-Blue gradient matching header -->
+    <color name="progressTrack">#EDE9F7</color>
+    <color name="progressTrackColor">#EDE9F7</color>
+    <color name="progressStart">#8A2BE2</color>          <!-- Use headerStart -->
+    <color name="progressMid">#7B68EE</color>           <!-- Use headerMid -->
+    <color name="progressEnd">#4169E1</color>           <!-- Use headerEnd -->
+    
+    <!-- Interactive Elements -->
+    <color name="rippleColor">#1AFF1493</color>        <!-- Hot pink ripple -->
+    <color name="dividerColor">#FFB6C1</color>         <!-- Light pink divider -->
+    <color name="borderColor">#F8DBF2</color>           <!-- Light pink border -->
+    
+    <!-- Checkbox -->
+    <color name="cbMint">#FFB6C1</color>               <!-- Light pink background -->
+    <color name="cbStroke">#8A2BE2</color>            <!-- Purple stroke -->
+    <color name="cbTick">#FFFFFF</color>               <!-- White tick -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    
+    <!-- Bottom Navigation - Hot Pink themed -->
+    <color name="navBg">#FFFFFF</color>                <!-- White nav background -->
+    <color name="navItemSelected">#FF1493</color>      <!-- Hot Pink selected item -->
+    <color name="navItemUnselected">#999999</color>    <!-- Light gray unselected -->
+    
+    <!-- Header gradient - Purple-Blue mix -->
+    <color name="headerStart">#8A2BE2</color>           <!-- Purple start -->
+    <color name="headerEnd">#4169E1</color>             <!-- Blue end -->
+    <color name="headerMid">#7B68EE</color>             <!-- Purple-Blue transition -->
+    
+    <!-- FAB and Buttons - Hot Pink -->
+    <color name="fabBackground">#FF1493</color>        <!-- Hot Pink FAB -->
+    <color name="buttonBackground">#FF1493</color>      <!-- Hot Pink buttons -->
+    
+    <!-- Neutral UI helpers for consistency -->
+    <color name="menuBubble">#F5F6FA</color>            <!-- Soft gray bubble for dot-menu -->
+    <color name="iconNeutral">#8E8E93</color>            <!-- Uniform tint for subtle icons -->
+    
+    <!-- Shadow colors -->
+    <color name="shadowLight">#1A000000</color>
+    <color name="shadowMedium">#33000000</color>
+    
+    <!-- Water theme colors -->
+    <color name="waterLight">#87CEEB</color>           <!-- Light cyan -->
+    <color name="waterMedium">#00CED1</color>           <!-- Aqua -->
+    <color name="waterDark">#007ACC</color>            <!-- Deep blue -->
+    <color name="waterBg">#F0F8FF</color>              <!-- Light water blue background -->
+    <color name="waterCard">#FFFFFF</color>            <!-- Clean white cards -->
+
+
+    <!-- Habit icon colors (moved out of Kotlin) -->
+    <color name="habitWater">#2196F3</color>     <!-- was parseColor("#2196F3") -->
+    <color name="habitExercise">#FF9800</color>  <!-- was "#FF9800" -->
+    <color name="habitRead">#9C27B0</color>      <!-- was "#9C27B0" -->
+    <color name="habitSleep">#673AB7</color>     <!-- was "#673AB7" -->
+    <color name="habitMeditate">#00BCD4</color>  <!-- was "#00BCD4" -->
+    <color name="habitEat">#F44336</color>       <!-- was "#F44336" -->
+    <color name="habitStudy">#3F51B5</color>     <!-- was "#3F51B5" -->
+    <color name="habitDefault">#E65100</color>   <!-- was "#E65100" -->
+
+
+</resources>

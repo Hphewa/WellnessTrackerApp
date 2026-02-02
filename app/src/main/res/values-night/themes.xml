@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Purple-Blue with Hot Pink theme (dark mode) -->
+    
+    <!-- Primary Colors for dark mode -->
+    <color name="primaryColor">#7B68EE</color>          <!-- Light purple-violet -->
+    <color name="primaryDark">#8A2BE2</color>          <!-- Purple -->
+    <color name="secondaryColor">#FF1493</color>       <!-- Hot Pink accent -->
+    
+    <!-- Dark backgrounds -->
+    <color name="backgroundColor">#1A0F1A</color>       <!-- Dark purple background -->
+    <color name="cardBg">#251825</color>              <!-- Dark card background -->
+    
+    <!-- Dark mode text -->
+    <color name="textColorPrimary">#FFFFFF</color>      <!-- White text -->
+    <color name="textColorSecondary">#E0C0E0</color>    <!-- Light purple text -->
+    
+    <!-- Progress Circle - Navy blue with light blue -->
+    <color name="progressTrack">#E5E7EB</color>        <!-- Light gray track -->
+    <color name="progressStart">#1E3A8A</color>        <!-- Navy blue -->
+    <color name="progressMid">#2563EB</color>          <!-- Medium blue -->
+    <color name="progressEnd">#3B82F6</color>           <!-- Light blue -->
+    
+    <!-- Checkbox dark mode -->
+    <color name="cbMint">#251825</color>               <!-- Dark purple bg -->
+    <color name="cbStroke">#7B68EE</color>             <!-- Light purple stroke -->
+    <color name="cbTick">#FFFFFF</color>               <!-- White tick -->
+    
+    <!-- Navigation dark mode -->
+    <color name="navBg">#1A0F1A</color>               <!-- Dark nav background -->
+    <color name="navItemSelected">#FF1493</color>      <!-- Hot Pink selected -->
+    <color name="navItemUnselected">#999999</color>     <!-- Gray unselected -->
+    
+    <!-- FAB dark mode -->
+    <color name="fabBackground">#FF1493</color>        <!-- Hot Pink FAB -->
+    <color name="buttonBackground">#FF1493</color>     <!-- Hot Pink buttons -->
+    
+</resources>
